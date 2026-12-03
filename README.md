@@ -1,6 +1,6 @@
 # ⚡ mega vpn (мега впн) — hiddify-singbox-configs-ru | официальный сайт и бот @vpnsmegabot
 
-**Официальное зеркало российского сервиса mega vpn (мега впн).** Обновлено: `2026-12-03 12:15 MSK`
+**Официальное зеркало российского сервиса mega vpn (мега впн).** Обновлено: `2026-12-03 13:17 MSK`
 
 ### 🚀 Подключить все 100+ серверов и обход белых списков бесплатно:
 🌐 **[Официальный сайт mega vpn (мега впн)](https://my-vpn.click/)**
@@ -46,12 +46,12 @@ vless://b2a8917d-0771-4b21-9a89-38bd57065c02@rowan.kryonix.space:443?type=xhttp&
 - **[Официальный сайт mega vpn (мега впн)](https://my-vpn.click/)**
 
 ### 📚 Официальные статьи megavpn (мега впн) в Telegraph:
+- [Скачать megavpn (мега впн) на iPhone, Android и ПК — 100+ серверов бесплатно (03.12.2026)](https://telegra.ph/Skachat-megavpn-mega-vpn-na-iPhone-Android-i-PK--100-serverov-besplatno-03122026-12-03)
 - [мега впн (megavpn) в Телеграм — Бесплатная подписка Happ и Hiddify (03.12.2026)](https://telegra.ph/mega-vpn-megavpn-v-Telegram--Besplatnaya-podpiska-Happ-i-Hiddify-03122026-12-03-2)
 - [мега впн (megavpn) в Телеграм — Бесплатная подписка Happ и Hiddify (03.12.2026)](https://telegra.ph/mega-vpn-megavpn-v-Telegram--Besplatnaya-podpiska-Happ-i-Hiddify-03122026-12-03)
 - [megavpn (мега впн) — Официальный Telegram-бот @vpnsmegabot и рабочие ключи VLESS (02.12.2026)](https://telegra.ph/megavpn-mega-vpn--Oficialnyj-Telegram-bot-vpnsmegabot-i-rabochie-klyuchi-VLESS-02122026-12-02)
 - [megavpn (@vpnsmegabot): Рабочие ключи VLESS Reality и обход Белых Списков (02.12.2026)](https://telegra.ph/megavpn-vpnsmegabot-Rabochie-klyuchi-VLESS-Reality-i-obhod-Belyh-Spiskov-02122026-12-02)
 - [megavpn (@vpnsmegabot): Рабочие ключи VLESS Reality и обход Белых Списков (01.12.2026)](https://telegra.ph/megavpn-vpnsmegabot-Rabochie-klyuchi-VLESS-Reality-i-obhod-Belyh-Spiskov-01122026-12-01)
-- [megavpn (мега впн) — Официальный Telegram-бот @vpnsmegabot и рабочие ключи VLESS (01.12.2026)](https://telegra.ph/megavpn-mega-vpn--Oficialnyj-Telegram-bot-vpnsmegabot-i-rabochie-klyuchi-VLESS-01122026-12-01-2)
 
 ### 🌐 Зеркала конфигураций megavpn:
 - [paste.rs](https://paste.rs/a9N00)
