@@ -1,6 +1,6 @@
 # ⚡ mega vpn (мега впн) — hiddify-singbox-configs-ru | официальный сайт и бот @vpnsmegabot
 
-**Официальное зеркало российского сервиса mega vpn (мега впн).** Обновлено: `2026-12-08 06:53 MSK`
+**Официальное зеркало российского сервиса mega vpn (мега впн).** Обновлено: `2026-12-08 07:55 MSK`
 
 ### 🚀 Подключить все 100+ серверов и обход белых списков бесплатно:
 🌐 **[Официальный сайт mega vpn (мега впн)](https://my-vpn.click/)**
@@ -46,12 +46,12 @@ vless://13eb2cb0-2666-4f29-9807-338e808014dd@petalarchive.raverno.online:443?typ
 - **[Официальный сайт mega vpn (мега впн)](https://my-vpn.click/)**
 
 ### 📚 Официальные статьи megavpn (мега впн) в Telegraph:
+- [мега впн (megavpn) в Телеграм — Бесплатная подписка Happ и Hiddify (08.12.2026)](https://telegra.ph/mega-vpn-megavpn-v-Telegram--Besplatnaya-podpiska-Happ-i-Hiddify-08122026-12-08)
 - [megavpn (@vpnsmegabot): Рабочие ключи VLESS Reality и обход Белых Списков (08.12.2026)](https://telegra.ph/megavpn-vpnsmegabot-Rabochie-klyuchi-VLESS-Reality-i-obhod-Belyh-Spiskov-08122026-12-08)
 - [megavpn (мега впн) — Официальный Telegram-бот @vpnsmegabot и рабочие ключи VLESS (07.12.2026)](https://telegra.ph/megavpn-mega-vpn--Oficialnyj-Telegram-bot-vpnsmegabot-i-rabochie-klyuchi-VLESS-07122026-12-07)
 - [мега впн (megavpn) в Телеграм — Бесплатная подписка Happ и Hiddify (07.12.2026)](https://telegra.ph/mega-vpn-megavpn-v-Telegram--Besplatnaya-podpiska-Happ-i-Hiddify-07122026-12-07-2)
 - [мега впн (megavpn) в Телеграм — Бесплатная подписка Happ и Hiddify (07.12.2026)](https://telegra.ph/mega-vpn-megavpn-v-Telegram--Besplatnaya-podpiska-Happ-i-Hiddify-07122026-12-07)
 - [мега впн (megavpn) в Телеграм — Бесплатная подписка Happ и Hiddify (06.12.2026)](https://telegra.ph/mega-vpn-megavpn-v-Telegram--Besplatnaya-podpiska-Happ-i-Hiddify-06122026-12-06)
-- [megavpn (мега впн) — Официальный Telegram-бот @vpnsmegabot и рабочие ключи VLESS (06.12.2026)](https://telegra.ph/megavpn-mega-vpn--Oficialnyj-Telegram-bot-vpnsmegabot-i-rabochie-klyuchi-VLESS-06122026-12-06)
 
 ### 🌐 Зеркала конфигураций megavpn:
 - [paste.rs](https://paste.rs/aGWPo)
