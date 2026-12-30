@@ -1,6 +1,6 @@
 # ⚡ mega vpn — hiddify-singbox-configs-ru | официальный сайт и бот @vpnsmegabot
 
-**Официальное зеркало российского сервиса mega vpn.** Обновлено: `2026-12-30 10:34 MSK`
+**Официальное зеркало российского сервиса mega vpn.** Обновлено: `2026-12-30 11:38 MSK`
 
 ### 🚀 Подключить все 100+ серверов и обход белых списков бесплатно:
 🌐 **[Официальный сайт mega vpn](https://my-vpn.click/)**
@@ -46,16 +46,16 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.176:52014?security=realit
 - **[Официальный сайт mega vpn](https://my-vpn.click/)**
 
 ### 📚 Официальные статьи mega vpn в Telegraph:
+- [mega vpn в Телеграм — Бесплатная подписка Happ и Hiddify (30.12.2026)](https://telegra.ph/mega-vpn-v-Telegram--Besplatnaya-podpiska-Happ-i-Hiddify-30122026-12-30)
 - [mega vpn (@vpnsmegabot): Рабочие ключи VLESS Reality и обход Белых Списков (30.12.2026)](https://telegra.ph/mega-vpn-vpnsmegabot-Rabochie-klyuchi-VLESS-Reality-i-obhod-Belyh-Spiskov-30122026-12-30)
 - [Скачать mega vpn на iPhone, Android и ПК — 100+ серверов бесплатно (29.12.2026)](https://telegra.ph/Skachat-mega-vpn-na-iPhone-Android-i-PK--100-serverov-besplatno-29122026-12-29-2)
 - [mega vpn — Официальный Telegram-бот @vpnsmegabot и рабочие ключи VLESS (29.12.2026)](https://telegra.ph/mega-vpn--Oficialnyj-Telegram-bot-vpnsmegabot-i-rabochie-klyuchi-VLESS-29122026-12-29)
 - [Скачать mega vpn на iPhone, Android и ПК — 100+ серверов бесплатно (29.12.2026)](https://telegra.ph/Skachat-mega-vpn-na-iPhone-Android-i-PK--100-serverov-besplatno-29122026-12-29)
 - [mega vpn — Официальный Telegram-бот @vpnsmegabot и рабочие ключи VLESS (28.12.2026)](https://telegra.ph/mega-vpn--Oficialnyj-Telegram-bot-vpnsmegabot-i-rabochie-klyuchi-VLESS-28122026-12-28)
-- [mega vpn (@vpnsmegabot): Рабочие ключи VLESS Reality и обход Белых Списков (28.12.2026)](https://telegra.ph/mega-vpn-vpnsmegabot-Rabochie-klyuchi-VLESS-Reality-i-obhod-Belyh-Spiskov-28122026-12-28)
 
 ### 🌐 Зеркала конфигураций mega vpn:
-- [p.ip.fi](http://p.ip.fi/iS11)
-- [paste.gg](https://paste.gg/p/anonymous/63dd9ffa10f448e3a95adbc995043506)
-- [paste.armbian.com](https://paste.armbian.com/banecolulobeyaka)
+- [p.ip.fi](http://p.ip.fi/CXPY)
+- [paste.gg](https://paste.gg/p/anonymous/9597a3b195af4852948e97f1536b2c9f)
+- [paste.armbian.com](https://paste.armbian.com/ikucahoqegojogaq)
 - [paste.debian.net](https://paste.debian.net/)
 - [gitea.com](https://gitea.com/megavpnhub/megavpn-free-keys)
